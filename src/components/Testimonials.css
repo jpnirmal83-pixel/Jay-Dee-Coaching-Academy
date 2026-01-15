@@ -1,0 +1,54 @@
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.testimonials .subtitle {
+  font-size: 0.95rem;
+  color: var(--text-light);
+}
+
+.testimonials-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.testimonial-card {
+  background: var(--bg-card, #ffffff);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  box-shadow: var(--shadow, 0 4px 10px rgba(0,0,0,0.06));
+}
+
+.testimonial-message {
+  font-size: 0.9rem;
+  color: var(--text);
+  margin-bottom: 0.75rem;
+}
+
+.testimonial-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.8rem;
+}
+
+.testimonial-name {
+  font-weight: 600;
+}
+
+.testimonial-exam {
+  color: var(--text-light);
+}
+
+
+
+
+
+
+
+
+
+

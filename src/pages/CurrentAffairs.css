@@ -1,0 +1,136 @@
+.current-affairs-page {
+  animation: fadeIn 0.5s ease;
+}
+
+.affairs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 1.5rem;
+}
+
+.affair-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.affair-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}
+
+.affair-header h3 {
+  margin: 0;
+  flex: 1;
+  color: var(--text);
+}
+
+.category-badge {
+  padding: 0.25rem 0.75rem;
+  background: var(--info);
+  color: white;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.affair-description {
+  color: var(--text-light);
+  margin-bottom: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+.affair-meta {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: var(--bg);
+  border-radius: 0.5rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-light);
+  font-size: 0.875rem;
+}
+
+.affair-content {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: var(--bg);
+  border-radius: 0.5rem;
+  color: var(--text-light);
+  line-height: 1.6;
+  flex: 1;
+}
+
+.affair-relevance {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  background: var(--bg);
+  border-radius: 0.5rem;
+}
+
+.affair-relevance svg {
+  color: var(--text-light);
+  flex-shrink: 0;
+}
+
+.relevance-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.relevance-tag {
+  padding: 0.25rem 0.75rem;
+  background: var(--secondary);
+  color: white;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.affair-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.affair-actions .btn {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.affair-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .affairs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
